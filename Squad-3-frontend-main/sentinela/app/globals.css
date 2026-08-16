@@ -1,0 +1,203 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@import 'leaflet/dist/leaflet.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Tactical status tokens */
+  --color-patrol: var(--patrol);
+  --color-dispatch: var(--dispatch);
+  --color-incident-high: var(--incident-high);
+  --color-incident-medium: var(--incident-medium);
+  --color-incident-low: var(--incident-low);
+  --color-available: var(--available);
+  --color-panel: var(--panel);
+
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  color-scheme: dark;
+  --radius: 0.5rem;
+
+  /* Deep tactical slate/zinc base */
+  --background: oklch(0.17 0.012 258);
+  --foreground: oklch(0.96 0.004 250);
+
+  --panel: oklch(0.21 0.014 258 / 72%);
+  --card: oklch(0.21 0.014 258 / 72%);
+  --card-foreground: oklch(0.96 0.004 250);
+  --popover: oklch(0.19 0.014 258);
+  --popover-foreground: oklch(0.96 0.004 250);
+
+  --primary: oklch(0.66 0.17 245);
+  --primary-foreground: oklch(0.16 0.012 258);
+
+  --secondary: oklch(0.27 0.016 258);
+  --secondary-foreground: oklch(0.96 0.004 250);
+
+  --muted: oklch(0.25 0.014 258);
+  --muted-foreground: oklch(0.68 0.012 256);
+
+  --accent: oklch(0.28 0.02 250);
+  --accent-foreground: oklch(0.96 0.004 250);
+
+  --destructive: oklch(0.62 0.23 25);
+
+  --border: oklch(0.75 0.02 255 / 12%);
+  --input: oklch(0.75 0.02 255 / 16%);
+  --ring: oklch(0.66 0.17 245);
+
+  /* Status colors */
+  --patrol: oklch(0.68 0.17 245);          /* neon blue */
+  --dispatch: oklch(0.79 0.16 72);         /* amber */
+  --incident-high: oklch(0.63 0.24 26);    /* red */
+  --incident-medium: oklch(0.75 0.17 62);  /* orange */
+  --incident-low: oklch(0.75 0.13 205);    /* muted cyan */
+  --available: oklch(0.76 0.18 155);       /* green */
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'ss01', 'cv01';
+  }
+}
+
+/* Subtle tactical grid backdrop */
+.tactical-grid {
+  background-image:
+    linear-gradient(to right, oklch(0.75 0.02 255 / 5%) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.75 0.02 255 / 5%) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.glass {
+  backdrop-filter: blur(14px) saturate(1.2);
+  background-color: var(--panel);
+}
+
+/* Leaflet dark tuning */
+.leaflet-container {
+  background: oklch(0.15 0.012 258);
+  font-family: var(--font-sans);
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: oklch(0.19 0.014 258);
+  color: var(--foreground);
+  border: 1px solid oklch(0.75 0.02 255 / 14%);
+  box-shadow: 0 10px 40px oklch(0 0 0 / 55%);
+}
+.leaflet-popup-content {
+  margin: 0;
+}
+.leaflet-popup-close-button {
+  color: var(--muted-foreground) !important;
+  top: 7px !important;
+  right: 7px !important;
+  z-index: 2;
+  display: grid !important;
+  width: 24px !important;
+  height: 24px !important;
+  place-items: center;
+  padding: 0 !important;
+  border-radius: 6px;
+  background: var(--secondary) !important;
+  line-height: 1 !important;
+}
+.leaflet-popup-close-button:hover {
+  color: var(--foreground) !important;
+  background: var(--accent) !important;
+}
+.leaflet-bar,
+.leaflet-control-zoom a {
+  background: oklch(0.21 0.014 258) !important;
+  color: var(--foreground) !important;
+  border-color: oklch(0.75 0.02 255 / 14%) !important;
+}
+.leaflet-control-attribution {
+  background: oklch(0.15 0.012 258 / 70%) !important;
+  color: oklch(0.6 0.012 256) !important;
+}
+.leaflet-control-attribution a {
+  color: var(--patrol) !important;
+}
+
+/* Marker pulse animations */
+@keyframes tactical-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--pulse-color);
+  }
+  70% {
+    box-shadow: 0 0 0 12px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+.unit-marker {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 2px solid oklch(0.96 0.004 250 / 90%);
+  color: oklch(0.16 0.012 258);
+  animation: tactical-pulse 2s infinite;
+}
+.incident-marker {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px 9999px 9999px 2px;
+  transform: rotate(45deg);
+  border: 2px solid oklch(0.96 0.004 250 / 85%);
+}
+.incident-marker > * {
+  transform: rotate(-45deg);
+}
+
+/* thin scrollbars for panels */
+.slim-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(0.75 0.02 255 / 20%) transparent;
+}
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.slim-scroll::-webkit-scrollbar-thumb {
+  background: oklch(0.75 0.02 255 / 20%);
+  border-radius: 9999px;
+}

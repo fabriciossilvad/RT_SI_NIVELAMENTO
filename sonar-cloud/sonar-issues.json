@@ -1,0 +1,3064 @@
+{
+  "total": 53,
+  "p": 1,
+  "ps": 53,
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 53,
+    "total": 53
+  },
+  "effortTotal": 428,
+  "debtTotal": 428,
+  "issues": [
+    {
+      "key": "AaAMJWt7yyfysVyc0adW",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/api/route/route.ts",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 12,
+      "hash": "9b78f89ad4c5b8dc39610fb4e04437a6",
+      "textRange": {
+        "startLine": 12,
+        "endLine": 12,
+        "startOffset": 61,
+        "endOffset": 95
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuGyyfysVyc0adX",
+      "rule": "typescript:S2004",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 151,
+      "hash": "ca93136461921f6d981c2bc32c066c71",
+      "textRange": {
+        "startLine": 151,
+        "endLine": 151,
+        "startOffset": 58,
+        "endOffset": 60
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 49,
+                "endLine": 49,
+                "startOffset": 24,
+                "endOffset": 37
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 147,
+                "endLine": 147,
+                "startOffset": 15,
+                "endOffset": 17
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 148,
+                "endLine": 148,
+                "startOffset": 40,
+                "endOffset": 42
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 149,
+                "endLine": 149,
+                "startOffset": 30,
+                "endOffset": 32
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 150,
+                "endLine": 150,
+                "startOffset": 32,
+                "endOffset": 34
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this code to not nest functions more than 5 levels deep.",
+      "effort": "20min",
+      "debt": "20min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "brain-overload",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuGyyfysVyc0adY",
+      "rule": "typescript:S2004",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 159,
+      "hash": "daf6748628817792497f972a601ed0f9",
+      "textRange": {
+        "startLine": 159,
+        "endLine": 159,
+        "startOffset": 41,
+        "endOffset": 43
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 49,
+                "endLine": 49,
+                "startOffset": 24,
+                "endOffset": 37
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 147,
+                "endLine": 147,
+                "startOffset": 15,
+                "endOffset": 17
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 148,
+                "endLine": 148,
+                "startOffset": 40,
+                "endOffset": 42
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 149,
+                "endLine": 149,
+                "startOffset": 30,
+                "endOffset": 32
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+              "textRange": {
+                "startLine": 150,
+                "endLine": 150,
+                "startOffset": 32,
+                "endOffset": 34
+              },
+              "msg": "Nesting +1"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this code to not nest functions more than 5 levels deep.",
+      "effort": "20min",
+      "debt": "20min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "brain-overload",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuGyyfysVyc0adZ",
+      "rule": "typescript:S6582",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 301,
+      "hash": "63a537c7d4098e057dd2d48d2399bcd7",
+      "textRange": {
+        "startLine": 301,
+        "endLine": 301,
+        "startOffset": 8,
+        "endOffset": 48
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "editable-source",
+        "es2020",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtUyyfysVyc0adL",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 31,
+      "hash": "6cedeacc08fd1d4cf1c285b9a308f512",
+      "textRange": {
+        "startLine": 31,
+        "endLine": 43,
+        "startOffset": 29,
+        "endOffset": 20
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtUyyfysVyc0adM",
+      "rule": "typescript:S6847",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 85,
+      "hash": "c3cb7442ad200ff7af579473c9694a14",
+      "textRange": {
+        "startLine": 85,
+        "endLine": 91,
+        "startOffset": 14,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Non-interactive elements should not be assigned mouse or keyboard event listeners.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtUyyfysVyc0adN",
+      "rule": "typescript:S1082",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 85,
+      "hash": "c3cb7442ad200ff7af579473c9694a14",
+      "textRange": {
+        "startLine": 85,
+        "endLine": 91,
+        "startOffset": 14,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Visible, non-interactive elements with click handlers must have at least one keyboard listener.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "BUG",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtByyfysVyc0adG",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 17,
+      "hash": "d8589405dc35d1b9d309c3e12dd12a05",
+      "textRange": {
+        "startLine": 17,
+        "endLine": 24,
+        "startOffset": 33,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtByyfysVyc0adH",
+      "rule": "typescript:S6847",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 73,
+      "hash": "c3cb7442ad200ff7af579473c9694a14",
+      "textRange": {
+        "startLine": 73,
+        "endLine": 79,
+        "startOffset": 12,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Non-interactive elements should not be assigned mouse or keyboard event listeners.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtByyfysVyc0adI",
+      "rule": "typescript:S1082",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 73,
+      "hash": "c3cb7442ad200ff7af579473c9694a14",
+      "textRange": {
+        "startLine": 73,
+        "endLine": 79,
+        "startOffset": 12,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Visible, non-interactive elements with click handlers must have at least one keyboard listener.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "BUG",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWs4yyfysVyc0adF",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/map-toolbar.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 28,
+      "hash": "5bc93968130c8738ea4d5779d754820b",
+      "textRange": {
+        "startLine": 28,
+        "endLine": 39,
+        "startOffset": 27,
+        "endOffset": 18
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtdyyfysVyc0adO",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 25,
+      "hash": "8368afcaef6c8a56cf7eb69a5f4f087a",
+      "textRange": {
+        "startLine": 25,
+        "endLine": 25,
+        "startOffset": 27,
+        "endOffset": 71
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtdyyfysVyc0adP",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 112,
+      "hash": "06755096f10856a0cf17a6f1c049be25",
+      "textRange": {
+        "startLine": 112,
+        "endLine": 116,
+        "startOffset": 26,
+        "endOffset": 88
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtdyyfysVyc0adQ",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 114,
+      "hash": "1fc70577b5827d2e0bede95ceff77269",
+      "textRange": {
+        "startLine": 114,
+        "endLine": 116,
+        "startOffset": 28,
+        "endOffset": 88
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtdyyfysVyc0adR",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 120,
+      "hash": "811ef6153e3bf0d434a94c439c80f728",
+      "textRange": {
+        "startLine": 120,
+        "endLine": 120,
+        "startOffset": 45,
+        "endOffset": 78
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtdyyfysVyc0adS",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 203,
+      "hash": "73971d27a2b17b6945873df4cde4396a",
+      "textRange": {
+        "startLine": 203,
+        "endLine": 203,
+        "startOffset": 15,
+        "endOffset": 80
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtLyyfysVyc0adJ",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/tactical-map.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 144,
+      "hash": "905bc9b124c16c4e92da5486ac76ce46",
+      "textRange": {
+        "startLine": 144,
+        "endLine": 157,
+        "startOffset": 36,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtLyyfysVyc0adK",
+      "rule": "typescript:S7765",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/tactical-map.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 165,
+      "hash": "2f4a0f4aa2c8ce35404d119bb4b18aba",
+      "textRange": {
+        "startLine": 165,
+        "endLine": 165,
+        "startOffset": 26,
+        "endOffset": 30
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use `.includes()` instead of `.some()` when checking value existence.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "editable-source",
+        "es2016",
+        "readability"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWq0yyfysVyc0adB",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 12,
+      "hash": "657059a93e18a89533623c4cfee3d049",
+      "textRange": {
+        "startLine": 12,
+        "endLine": 20,
+        "startOffset": 20,
+        "endOffset": 1
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWq0yyfysVyc0adC",
+      "rule": "typescript:S3358",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 22,
+      "hash": "5a17ae5100457f8a0c11ea1bc7dd3142",
+      "textRange": {
+        "startLine": 22,
+        "endLine": 22,
+        "startOffset": 39,
+        "endOffset": 86
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Extract this nested ternary operation into an independent statement.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "editable-source"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWq0yyfysVyc0adD",
+      "rule": "typescript:S3923",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 25,
+      "hash": "d1865505a15a1d9e7a9da2c61b21d740",
+      "textRange": {
+        "startLine": 25,
+        "endLine": 25,
+        "startOffset": 48,
+        "endOffset": 73
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "This conditional operation returns the same value whether the condition is \"true\" or \"false\".",
+      "effort": "15min",
+      "debt": "15min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "BUG",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWq0yyfysVyc0adE",
+      "rule": "typescript:S6759",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 35,
+      "hash": "44b79ef442a40d94ac94ae8cf53e39ea",
+      "textRange": {
+        "startLine": 35,
+        "endLine": 35,
+        "startOffset": 23,
+        "endOffset": 88
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Mark the props of the component as read-only.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "react",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtoyyfysVyc0adT",
+      "rule": "typescript:S2933",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 11,
+      "hash": "dc9143167daf7594aa51630e64f18199",
+      "textRange": {
+        "startLine": 11,
+        "endLine": 11,
+        "startOffset": 13,
+        "endOffset": 40
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 2,
+                "endOffset": 19
+              },
+              "msg": "Member 'incidents' is never reassigned; mark it as `readonly`."
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+              "textRange": {
+                "startLine": 14,
+                "endLine": 14,
+                "startOffset": 2,
+                "endOffset": 15
+              },
+              "msg": "Member 'units' is never reassigned; mark it as `readonly`."
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+              "textRange": {
+                "startLine": 15,
+                "endLine": 15,
+                "startOffset": 2,
+                "endOffset": 20
+              },
+              "msg": "Member 'heatPoints' is never reassigned; mark it as `readonly`."
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Mark these members as `readonly`.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "confusing",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtxyyfysVyc0adU",
+      "rule": "typescript:S1854",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/unit-movement.ts",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 47,
+      "hash": "c12d6ecdca153f60bfad19530292624a",
+      "textRange": {
+        "startLine": 47,
+        "endLine": 47,
+        "startOffset": 6,
+        "endOffset": 17
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this useless assignment to variable \"remainingKm\".",
+      "effort": "1min",
+      "debt": "1min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "cwe",
+        "editable-source",
+        "unused"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWtxyyfysVyc0adV",
+      "rule": "typescript:S7755",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/unit-movement.ts",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 61,
+      "hash": "4fb8ee66c00e45d92831fea90da10dc8",
+      "textRange": {
+        "startLine": 61,
+        "endLine": 61,
+        "startOffset": 23,
+        "endOffset": 38
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `.at(…)` over `[….length - index]`.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "editable-source",
+        "es2022",
+        "performance",
+        "readability",
+        "type-dependent"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWu4yyfysVyc0adz",
+      "rule": "docker:S6471",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/Dockerfile",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 1,
+      "hash": "102bce9714f039fdf6db278de6328944",
+      "textRange": {
+        "startLine": 1,
+        "endLine": 1,
+        "startOffset": 0,
+        "endOffset": 21
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "The \"python\" image runs with \"root\" as the default user. Make sure it is safe here.",
+      "effort": "15min",
+      "debt": "15min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "cwe",
+        "dockerfile",
+        "former-hotspot"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "VULNERABILITY",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWu4yyfysVyc0ad0",
+      "rule": "docker:S8541",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/Dockerfile",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 10,
+      "hash": "7bfc01c8153947a490acba996f671651",
+      "textRange": {
+        "startLine": 10,
+        "endLine": 10,
+        "startOffset": 4,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "VULNERABILITY",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWu4yyfysVyc0ad1",
+      "rule": "docker:S8544",
+      "severity": "MAJOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/Dockerfile",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 10,
+      "hash": "7bfc01c8153947a490acba996f671651",
+      "textRange": {
+        "startLine": 10,
+        "endLine": 10,
+        "startOffset": 4,
+        "endOffset": 50
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "VULNERABILITY",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adj",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 51,
+      "hash": "705a3a36ab4aa18684ee3091d7b7d882",
+      "textRange": {
+        "startLine": 51,
+        "endLine": 51,
+        "startOffset": 4,
+        "endOffset": 50
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adk",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 63,
+      "hash": "b8e04089ca8acb9010884589e2db5db7",
+      "textRange": {
+        "startLine": 63,
+        "endLine": 63,
+        "startOffset": 4,
+        "endOffset": 49
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adm",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 69,
+      "hash": "3fa243ed47459c671c5ba89623e29e7a",
+      "textRange": {
+        "startLine": 69,
+        "endLine": 69,
+        "startOffset": 4,
+        "endOffset": 14
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"dataInicio\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adl",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 70,
+      "hash": "4ad9321528d9bd0b206e4525504c2480",
+      "textRange": {
+        "startLine": 70,
+        "endLine": 70,
+        "startOffset": 4,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"dataFim\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adp",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 71,
+      "hash": "18c5723726280c556e2e02a9112cab21",
+      "textRange": {
+        "startLine": 71,
+        "endLine": 71,
+        "startOffset": 4,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"tipoCrime\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adn",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 72,
+      "hash": "149ca92fbde89a5d83039341e75dc23d",
+      "textRange": {
+        "startLine": 72,
+        "endLine": 72,
+        "startOffset": 4,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"diaSemana\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0ado",
+      "rule": "python:S117",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 74,
+      "hash": "6ae89e77be353467242af09b8466c17c",
+      "textRange": {
+        "startLine": 74,
+        "endLine": 74,
+        "startOffset": 4,
+        "endOffset": 12
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Rename this parameter \"statusBo\" to match the regular expression ^[_a-z][a-z0-9_]*$.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "convention"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "IDENTIFIABLE",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adq",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 82,
+      "hash": "7fcbfc55bb23b83986da50079578b83f",
+      "textRange": {
+        "startLine": 82,
+        "endLine": 82,
+        "startOffset": 4,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adr",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 96,
+      "hash": "2adc96336d4ae0607003772c232beb19",
+      "textRange": {
+        "startLine": 96,
+        "endLine": 96,
+        "startOffset": 28,
+        "endOffset": 72
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0ads",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 101,
+      "hash": "e45183ed9b6e397d676466e267014af5",
+      "textRange": {
+        "startLine": 101,
+        "endLine": 101,
+        "startOffset": 24,
+        "endOffset": 65
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adt",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 106,
+      "hash": "bf6f3905759adfa752d803897033685e",
+      "textRange": {
+        "startLine": 106,
+        "endLine": 106,
+        "startOffset": 38,
+        "endOffset": 77
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adu",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 111,
+      "hash": "8359891dae29f22b4a194274901d025a",
+      "textRange": {
+        "startLine": 111,
+        "endLine": 111,
+        "startOffset": 40,
+        "endOffset": 79
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adv",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 116,
+      "hash": "8f52b88564cd928d61c9f620bea7acee",
+      "textRange": {
+        "startLine": 116,
+        "endLine": 116,
+        "startOffset": 38,
+        "endOffset": 77
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWueyyfysVyc0adw",
+      "rule": "python:S8409",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 121,
+      "hash": "3bb5e8da9541b1fa1c442579481770ef",
+      "textRange": {
+        "startLine": 121,
+        "endLine": 121,
+        "startOffset": 47,
+        "endOffset": 87
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this redundant \"response_model\" parameter; it duplicates the return type annotation.",
+      "effort": "2min",
+      "debt": "2min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "api",
+        "fastapi",
+        "redundant"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0ada",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 39,
+      "hash": "457f7938c84cb78f0cfa15435a497177",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 50,
+        "endOffset": 70
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 46,
+                "endLine": 46,
+                "startOffset": 50,
+                "endOffset": 70
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 53,
+                "endLine": 53,
+                "startOffset": 50,
+                "endOffset": 70
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 59,
+                "endLine": 59,
+                "startOffset": 50,
+                "endOffset": 70
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 68,
+                "endLine": 68,
+                "startOffset": 50,
+                "endOffset": 70
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 77,
+                "endLine": 77,
+                "startOffset": 5,
+                "endOffset": 25
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Roubo a Transeunte\" 6 times.",
+      "effort": "12min",
+      "debt": "12min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adh",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 40,
+      "hash": "6cd569195316103c0750582849f98d29",
+      "textRange": {
+        "startLine": 40,
+        "endLine": 40,
+        "startOffset": 50,
+        "endOffset": 68
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 47,
+                "endLine": 47,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 54,
+                "endLine": 54,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 65,
+                "endLine": 65,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 78,
+                "endLine": 78,
+                "startOffset": 5,
+                "endOffset": 23
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Furto de Veículo\" 5 times.",
+      "effort": "10min",
+      "debt": "10min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adb",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 41,
+      "hash": "eb7249b4ca95237031501e7d6ad0ae44",
+      "textRange": {
+        "startLine": 41,
+        "endLine": 41,
+        "startOffset": 50,
+        "endOffset": 74
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 56,
+                "endLine": 56,
+                "startOffset": 50,
+                "endOffset": 74
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 66,
+                "endLine": 66,
+                "startOffset": 50,
+                "endOffset": 74
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 82,
+                "endLine": 82,
+                "startOffset": 5,
+                "endOffset": 29
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Perturbação do Sossego\" 4 times.",
+      "effort": "8min",
+      "debt": "8min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adc",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 42,
+      "hash": "2cbae05736a9fbe778ba1f010243eeda",
+      "textRange": {
+        "startLine": 42,
+        "endLine": 42,
+        "startOffset": 50,
+        "endOffset": 66
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 50,
+                "endOffset": 66
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 67,
+                "endLine": 67,
+                "startOffset": 50,
+                "endOffset": 66
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 80,
+                "endLine": 80,
+                "startOffset": 5,
+                "endOffset": 21
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Lesão Corporal\" 4 times.",
+      "effort": "8min",
+      "debt": "8min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0ade",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 43,
+      "hash": "d704d0415c1d3b5e2ac693b8f524a333",
+      "textRange": {
+        "startLine": 43,
+        "endLine": 43,
+        "startOffset": 50,
+        "endOffset": 68
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 50,
+                "endLine": 50,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 58,
+                "endLine": 58,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 64,
+                "endLine": 64,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 79,
+                "endLine": 79,
+                "startOffset": 5,
+                "endOffset": 23
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Roubo a Comércio\" 5 times.",
+      "effort": "10min",
+      "debt": "10min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0add",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 44,
+      "hash": "9aa9d3bc8ed965df0c97f17465509266",
+      "textRange": {
+        "startLine": 44,
+        "endLine": 44,
+        "startOffset": 50,
+        "endOffset": 76
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 51,
+                "endLine": 51,
+                "startOffset": 50,
+                "endOffset": 76
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 63,
+                "endLine": 63,
+                "startOffset": 50,
+                "endOffset": 76
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 81,
+                "endLine": 81,
+                "startOffset": 5,
+                "endOffset": 31
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Tráfico de Entorpecentes\" 4 times.",
+      "effort": "8min",
+      "debt": "8min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adf",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 45,
+      "hash": "9da7813c3ea286b3a5aef405a6d74e79",
+      "textRange": {
+        "startLine": 45,
+        "endLine": 45,
+        "startOffset": 50,
+        "endOffset": 69
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 57,
+                "endLine": 57,
+                "startOffset": 50,
+                "endOffset": 69
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 85,
+                "endLine": 85,
+                "startOffset": 5,
+                "endOffset": 24
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Furto em Comércio\" 3 times.",
+      "effort": "6min",
+      "debt": "6min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adg",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 49,
+      "hash": "658f01887a2dfe44a44cc6c64b07debb",
+      "textRange": {
+        "startLine": 49,
+        "endLine": 49,
+        "startOffset": 50,
+        "endOffset": 71
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 60,
+                "endLine": 60,
+                "startOffset": 50,
+                "endOffset": 71
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 69,
+                "endLine": 69,
+                "startOffset": 50,
+                "endOffset": 71
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 83,
+                "endLine": 83,
+                "startOffset": 5,
+                "endOffset": 26
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Furto em Residência\" 4 times.",
+      "effort": "8min",
+      "debt": "8min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuTyyfysVyc0adi",
+      "rule": "python:S1192",
+      "severity": "CRITICAL",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 61,
+      "hash": "1b9a70fe1f7d8219b0c6711a81bd6bab",
+      "textRange": {
+        "startLine": 61,
+        "endLine": 61,
+        "startOffset": 50,
+        "endOffset": 68
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 70,
+                "endLine": 70,
+                "startOffset": 50,
+                "endOffset": 68
+              },
+              "msg": "Duplication"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+              "textRange": {
+                "startLine": 84,
+                "endLine": 84,
+                "startOffset": 5,
+                "endOffset": 23
+              },
+              "msg": "Duplication"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Define a constant instead of duplicating this literal \"Roubo de Veículo\" 3 times.",
+      "effort": "6min",
+      "debt": "6min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "design"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "DISTINCT",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWumyyfysVyc0adx",
+      "rule": "secrets:S6698",
+      "severity": "BLOCKER",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/docker-compose.yml",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 27,
+      "hash": "49a2fad32bbca34646f66da7cd48c687",
+      "textRange": {
+        "startLine": 27,
+        "endLine": 27,
+        "startOffset": 48,
+        "endOffset": 54
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure this PostgreSQL password gets changed and removed from the code.",
+      "effort": "30min",
+      "debt": "30min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "cwe",
+        "secret"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "VULNERABILITY",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AaAMJWuwyyfysVyc0ady",
+      "rule": "python:S9083",
+      "severity": "MINOR",
+      "component": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/tests/test_trabalho01_api.py",
+      "project": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "line": 19,
+      "hash": "d36ec1116f305c324920f330aba8e3c5",
+      "textRange": {
+        "startLine": 19,
+        "endLine": 19,
+        "startOffset": 15,
+        "endOffset": 17
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove empty parentheses from this decorator.",
+      "effort": "1min",
+      "debt": "1min",
+      "assignee": "fabriciossilvad-5oHJ8@github",
+      "author": "fabriciossilvad@gmail.com",
+      "tags": [
+        "pytest",
+        "tests"
+      ],
+      "creationDate": "2026-08-16T19:51:03+0000",
+      "updateDate": "2026-08-16T19:55:47+0000",
+      "type": "CODE_SMELL",
+      "organization": "fabriciossilvad",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "RT_SI_NIVELAMENTO",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "df91fee1-5e0f-431a-ac03-40c15f6d5a90",
+      "lastChangeSource": "ANALYSIS"
+    }
+  ],
+  "components": [
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acw",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "page.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/page.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/docker-compose.yml",
+      "uuid": "AaAMJWNDyyfysVyc0ac8",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "docker-compose.yml",
+      "longName": "backend/backend/docker-compose.yml",
+      "path": "backend/backend/docker-compose.yml"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/tests/test_trabalho01_api.py",
+      "uuid": "AaAMJWNDyyfysVyc0ac9",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "test_trabalho01_api.py",
+      "longName": "backend/backend/tests/test_trabalho01_api.py",
+      "path": "backend/backend/tests/test_trabalho01_api.py"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acY",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "top-bar.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/top-bar.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/map-toolbar.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acZ",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "map-toolbar.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/map-toolbar.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/map-toolbar.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/main.py",
+      "uuid": "AaAMJWNDyyfysVyc0ac5",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "main.py",
+      "longName": "backend/backend/app/main.py",
+      "path": "backend/backend/app/main.py"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/api/route/route.ts",
+      "uuid": "AaAMJWNDyyfysVyc0acu",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "route.ts",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/api/route/route.ts",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/app/api/route/route.ts"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/Dockerfile",
+      "uuid": "AaAMJWNDyyfysVyc0ac_",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "Dockerfile",
+      "longName": "backend/backend/Dockerfile",
+      "path": "backend/backend/Dockerfile"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO",
+      "uuid": "AaAMJOJaAgSwIe6DyIsM",
+      "enabled": true,
+      "qualifier": "TRK",
+      "name": "RT_SI_NIVELAMENTO",
+      "longName": "RT_SI_NIVELAMENTO"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0aca",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "incidents-overlay.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/incidents-overlay.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/tactical-map.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acb",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "tactical-map.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/tactical-map.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/tactical-map.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+      "uuid": "AaAMJWNDyyfysVyc0acj",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "mock-command-center-repository.ts",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/repositories/mock-command-center-repository.ts"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acc",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "fleet-overlay.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/fleet-overlay.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "uuid": "AaAMJWNDyyfysVyc0acd",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "new-bo-modal.tsx",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/components/command-center/new-bo-modal.tsx"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:backend/backend/app/service.py",
+      "uuid": "AaAMJWNDyyfysVyc0ac2",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "service.py",
+      "longName": "backend/backend/app/service.py",
+      "path": "backend/backend/app/service.py"
+    },
+    {
+      "organization": "fabriciossilvad",
+      "key": "fabriciossilvad_RT_SI_NIVELAMENTO:Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/unit-movement.ts",
+      "uuid": "AaAMJWNDyyfysVyc0acn",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "unit-movement.ts",
+      "longName": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/unit-movement.ts",
+      "path": "Squad-3-frontend-main/Squad-3-frontend-main/sentinela/lib/unit-movement.ts"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "fabriciossilvad",
+      "name": "Fabrício Silva Dias"
+    }
+  ],
+  "facets": []
+}
